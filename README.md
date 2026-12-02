@@ -177,4 +177,6 @@ npm run dev
 1. Open **My Profile** from the sidebar. 
 2. If unverified, click **Send OTP to My Mobile**.
 3. Type the 6-digit OTP code received (or simulated) to verify your account.
-4. Open the **Rewards** page. Browse available perks, click **Claim**, and view your voucher codes under the **My Claimed Rewards** tab.
+4. Open the **Rewards** page. Browse available perks, click **Claim**, and view your voucher codes under the **My Claimed Rewards** tab.a
+
+App link - https://communityheros.netlify.app/
